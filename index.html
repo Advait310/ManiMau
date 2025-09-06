@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Love ❤️</title>
+  <style>
+    /* Carousel controls */
+.carousel-controls {
+  margin-top: 15px;
+}
+
+.carousel-controls button {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  color: #fff;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.carousel-controls button:hover {
+  background: linear-gradient(135deg, #ff4e78, #ff6aa2);
+  transform: scale(1.1) translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+       .fun-button {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      border: none;
+      padding: 15px 35px;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 40px;
+      color: #fff;
+      cursor: pointer;
+      margin: 15px;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .fun-button:hover {
+      background: linear-gradient(135deg, #ff4e78, #ff6aa2);
+      transform: scale(1.1) translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    /* Section spacing for fun buttons */
+    .fun-section {
+      margin-top: 60px; /* Adds more breathing room */
+    }
+
+    #fun-output {
+      font-size: 1.3rem;
+      margin-top: 25px;
+      min-height: 35px;
+      font-style: italic;
+      color: #fffbea;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+    }
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      margin-top: 80px;
+      font-size: 3rem;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin: 20px auto;
+      max-width: 600px;
+      line-height: 1.6;
+    }
+
+    /* Carousel container */
+    .carousel {
+      position: relative;
+      width: 300px;
+      height: 300px;
+      margin: 30px auto;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .carousel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .carousel img.active {
+      display: block;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .carousel-controls {
+      margin-top: 10px;
+    }
+
+    .carousel button {
+      background: #ff6b81;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      border-radius: 20px;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .carousel button:hover {
+      background: #ff4757;
+      transform: scale(1.05);
+    }
+
+    button.reveal {
+      background: #ff6b81;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border-radius: 30px;
+      color: #fff;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    button.reveal:hover {
+      background: #ff4757;
+      transform: scale(1.05);
+    }
+
+    .hidden-message {
+      display: none;
+      font-size: 2rem;
+      margin-top: 20px;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      background: red;
+      transform: rotate(45deg);
+      animation: floatUp 6s linear infinite;
+      bottom: -50px;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      border-radius: 50%;
+    }
+
+    .heart::before { top: -10px; left: 0; }
+    .heart::after { left: -10px; top: 0; }
+
+    @keyframes floatUp {
+      from { transform: translateY(0) rotate(45deg); opacity: 1; }
+      to { transform: translateY(-800px) rotate(45deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+    <h1>For my Love 💖</h1>
+  <h3>Hello World!! 💖</h3>
+  <p>
+    Yes you read that right Mani Mau, you are my world. 
+    This page is just for you, because you make my world brighter every single day.  
+    I’m so lucky to have you in my life.
+    You are my favorite story, my endless adventure, and my forever home.  
+    Every moment with you is a blessing I’ll never take for granted. 🌸
+    My love for you grows stronger every second, and this page is proof of it. 💕
+  
+  </p>
+
+  <!-- Photo Carousel -->
+  <div class="carousel">
+    <img src="1.jpeg" alt="Photo 1" class="active">
+    <img src="2.jpeg" alt="Photo 2">
+    <img src="3.jpeg" alt="Photo 3">
+    <img src="4.jpeg" alt="Photo 4">
+    <img src="5.jpeg" alt="Photo 4">
+    <img src="6.jpeg" alt="Photo 4">
+    <img src="7.jpeg" alt="Photo 4">
+  </div>
+  <div class="carousel-controls">
+    <button onclick="prevSlide()">⟨ Prev</button>
+    <button onclick="nextSlide()">Next ⟩</button>
+  </div>
+  <div>
+    <button class="fun-button" onclick="showCompliment()">💐 Compliment</button>
+    <button class="fun-button" onclick="showMemory()">📸 Memory</button>
+    <button class="fun-button" onclick="burstHearts()">💝 Surprise</button>
+  </div>
+
+  <div id="fun-output"></div>
+  <!-- Reveal message -->
+  <button class="reveal" onclick="showMessage()">Click Me 💕</button>
+  <div class="hidden-message" id="secretMessage">I Love You Forever ❤️</div>
+
+  <script>
+    // Reveal hidden message
+    function showMessage() {
+      document.getElementById("secretMessage").style.display = "block";
+    }
+
+    // Carousel logic
+    let currentSlide = 0;
+    const slides = document.querySelectorAll(".carousel img");
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle("active", i === index);
+      });
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Auto-play carousel every 5s
+    setInterval(nextSlide, 5000);
+
+    // Floating hearts
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }
+    setInterval(createHeart, 500);
+    const compliments = [
+      "You’re the most amazing person I know 💖",
+      "Your smile makes my day brighter 🌞",
+      "You make my life beautiful 🌸",
+      "You are the purest soul I have ever met",
+      "You are beautiful inside and out 🌹"
+    ];
+
+    const memories = [
+      "Remember our first date? That was magical ✨",
+      "First time when you touched me.... 🤭",
+      "Our first long drive...",
+      "I’ll never forget the day I texted you for the first time. 🏞️",
+      "First Time I kissed you... "
+    ];
+
+    function showCompliment() {
+      const msg = compliments[Math.floor(Math.random() * compliments.length)];
+      document.getElementById("fun-output").innerText = msg;
+    }
+
+    function showMemory() {
+      const msg = memories[Math.floor(Math.random() * memories.length)];
+      document.getElementById("fun-output").innerText = msg;
+    }
+
+    function burstHearts() {
+      for (let i = 0; i < 20; i++) {
+        setTimeout(createHeart, i * 100);
+      }
+      document.getElementById("fun-output").innerText = "Surprise shower of love! 💝";
+    }
+  </script>
+</body>
+</html>
